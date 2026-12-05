@@ -1,0 +1,6 @@
+[
+  {"id":"live-traffic","name":"HTO Live Traffic","desc":"Live air and sea traffic for the HTO","kind":"exe","repo":"Mystic16th/HTO-Live-Traffic","exe_prefix":"HTO_Live_Traffic_v","icon":"https://raw.githubusercontent.com/Mystic16th/HTO-Ecosystem/main/icons/live-traffic.png","order":1},
+  {"id":"live-weather","name":"HTO Live Weather","desc":"Real weather and .fmap for the HTO","kind":"exe","repo":"Mystic16th/HTO-Live-Weather","exe_prefix":"HTO_Live_Weather_v","icon":"https://raw.githubusercontent.com/Mystic16th/HTO-Ecosystem/main/icons/live-weather.png","order":2},
+  {"id":"live-map","name":"HTO Live Map","desc":"Planning, briefing and Quick Mission Builder","kind":"web","url":"https://mystic16th.github.io/HTO-Live-Map/","version_url":"https://mystic16th.github.io/HTO-Live-Map/version.json","icon":"https://raw.githubusercontent.com/Mystic16th/HTO-Ecosystem/main/icons/live-map.png","order":3},
+  {"id":"live-squadron","name":"Live Σquadron","desc":"Persistent squadron, aircraft and logbook","note":"Applicable to all BMS theaters","kind":"exe","repo":"Mystic16th/Live-Squadron","exe_prefix":"Live_Squadron_v","icon":"https://raw.githubusercontent.com/Mystic16th/HTO-Ecosystem/main/icons/live-squadron.png","order":4}
+]
