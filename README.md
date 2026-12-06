@@ -15,7 +15,7 @@ HTOe shows every tool as a card with its current version and its user manual, do
 
 HTO Live Traffic writes its files (e.g. `Live_Traffic.tac`) next to its own exe, inside `HTO Live Traffic\` in your HTOe folder.
 
-HTO Live Map is a website: **OPEN** opens it in your browser. Links on the website that open a tool work through HTOe; the first time, your browser asks once whether to open HTOe.
+HTO Live Map is a website: **OPEN** opens it in your browser.
 
 ## Good to know
 
