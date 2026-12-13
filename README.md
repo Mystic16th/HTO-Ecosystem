@@ -2,7 +2,7 @@
 
 # HTOe — HTO Ecosystem
 
-All of Mystic_J's Falcon BMS tools in one place: **HTO Live Traffic**, **HTO Live Weather**, **HTO Live Map** and **Live Σquadron** (*applicable to all BMS theaters*).
+All of Mystic_J's Falcon BMS tools in one place: **HTO Live Traffic**, **HTO Live Weather**, **HTO Live Map**, **Live Σquadron** and **Strategos** (the last two *applicable to all BMS theaters*).
 
 HTOe shows every tool as a card with its current version and its user manual, downloads it for you, opens it with one click, and tells you loudly — **MASTER CAUTION** — when a new version is out, together with what's new.
 
