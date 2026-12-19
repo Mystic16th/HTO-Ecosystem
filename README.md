@@ -17,6 +17,14 @@ HTO Live Traffic writes its files (e.g. `Live_Traffic.tac`) next to its own exe,
 
 HTO Live Map is a website: **OPEN** opens it in your browser.
 
+## HTO Theater updates
+
+From HTOe v1.0.5 the **HTO Theater** card keeps the HTO theater itself up to date (HTO v1.0.5 or newer, installed in Falcon BMS 4.38). HTOe finds your BMS folder by itself; if it can't, press **Set BMS folder** and paste it.
+
+When a theater update is out, the card shows **MASTER CAUTION**. Close BMS and the BMS Launcher, then press **UPDATE**. HTOe keeps a copy of every file it replaces: if something goes wrong it puts them back, and **Undo last update** brings back the previous version. If an update replaces a theater file you had changed yourself, your copy is kept in `HTOe_data\theater\changed`. You still start HTO from the BMS Launcher, as always.
+
+The full HTO installer is in the HTO post on the BMS Forum.
+
 ## Good to know
 
 - HTOe downloads only from the tools' own GitHub releases and checks every file before using it.
